@@ -23,7 +23,7 @@
   (package
    (inherit fooyin)
    (name "fooyin-dev-headers")
-   (version "v0.15.1")
+   (version "v0.16.0")
    (source (origin
 	    (method git-fetch)
 	    (uri (git-reference
@@ -32,7 +32,7 @@
 	    (file-name (git-file-name name version))
 	    (sha256
 	     (base32
-	      "0lms3vq9pd4b4fhn0jn9m9s0bjl0lfvfbjhs0zsfr1vyiv4hklxn"))))
+	      "186yh8n00gm8ay8kc772amh99ji8qi51qyb9b6va4qmpjn8gbqjk"))))
    (arguments
     (substitute-keyword-arguments
      arguments
