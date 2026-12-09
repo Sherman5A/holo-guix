@@ -170,7 +170,7 @@ implementation with gogdl and Amazon Games using Nile.")
 (define-public protontricks
   (package
    (name "protontricks")
-   (version "1.15.0")
+   (version "1.15.2")
    (source
     (origin
      (method git-fetch)
@@ -179,7 +179,7 @@ implementation with gogdl and Amazon Games using Nile.")
 	   (commit version)))
      (file-name (git-file-name name version))
      (sha256
-      (base32 "0vp48wxr7lrb3fgnyl74l4lgzlw4838drwwd4kpilpha2i3zlw7r"))))
+      (base32 "1jihpn6kdwz326yyjlfdd3xgqs848zvsv0gmszbcddfhlnf8s0fr"))))
    (build-system pyproject-build-system)
    (arguments (list #:tests? #f))
    (native-inputs (list python-wheel python-setuptools python-setuptools-scm python-pytest))
